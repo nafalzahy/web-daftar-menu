@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu LA.RISOLL</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header class="menu">
+    <h1><b>Daftar Menu LA.RISOLL</b></h1>
+    <div class="filter-buttons">
+      <button class="btn active" onclick="filterMenu('all')">Semua</button>
+      <button class="btn" onclick="filterMenu('risol')">Risol</button>
+      <button class="btn" onclick="filterMenu('rokuta')">Roti kukus Thailand</button>
+    </div>
+  </header>
+
+  <main>
+    <table id="menu-table">
+      <thead>
+        <tr>
+          <th>Varian</th>
+          <th>Isian</th>
+          <th>Harga</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="item risol">
+          <td>Risol Mayo</td>
+          <td>Dengan isian mayo, telur dan beef</td>
+          <td>Rp 2.500</td>
+        </tr>
+        <tr class="item risol">
+          <td>Risol Cokelat Crunchy</td>
+          <td>Dengan isian cokelat crunchy</td>
+          <td>Rp 2.500</td>
+        </tr>
+        <tr class="item risol">
+          <td>Risol Ayam Suwir</td>
+          <td>Dengan isian ayam suwir yang berbumbu</td>
+          <td>Rp 3.000</td>
+        </tr>
+         <tr class="item risol">
+          <td>Risol Pizza Bolognese</td>
+          <td>Dengan isian sosis yang dicampur saus bolognese</td>
+          <td>Rp 3.000</td>
+        </tr>
+         <tr class="item risol">
+          <td>Risol Mentai Crabstick</td>
+          <td>Dengan isian saus mentai, telur dan crabstick</td>
+          <td>Rp 3.000</td>
+        </tr>
+         <tr class="item risol">
+          <td>Udang Keju</td>
+          <td>Olahan udang dan daging ayam yang berisi keju lumer</td>
+          <td>Rp 3.000</td>
+        </tr>
+        <tr class="item rokuta">
+          <td>Strawberry</td>
+          <td>roti + selai strawberry</td>
+          <td>Rp 3.000</td>
+        </tr>
+         <tr class="item rokuta">
+          <td>Blueberry</td>
+          <td>roti + selai blueberry</td>
+          <td>Rp 3.000</td>
+        </tr>
+         <tr class="item rokuta">
+          <td>Melon</td>
+          <td>roti + selai melon</td>
+          <td>Rp 3.000</td>
+        </tr>
+         <tr class="item rokuta">
+          <td>Nanas</td>
+          <td>roti + selai nanas</td>
+          <td>Rp 3.000</td>
+        </tr> <tr class="item rokuta">
+          <td>Cokelat</td>
+          <td>roti + glaze cokelat</td>
+          <td>Rp 3.500</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Susu</td>
+          <td>roti + glaze susu</td>
+          <td>Rp 3.500</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Vanilla</td>
+          <td>roti + glaze vanilla</td>
+          <td>Rp 3.500</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Tiramisu</td>
+          <td>roti + glaze tiramisu</td>
+          <td>Rp 3.500</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Cappucino</td>
+          <td>roti + glaze capucino</td>
+          <td>Rp 4.000</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Taro</td>
+          <td>roti + glaze taro</td>
+          <td>Rp 4.000</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Greentea</td>
+          <td>roti + glaze greentea</td>
+          <td>Rp 4.000</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Cokelat Meses</td>
+          <td>roti + glaze cokelat + meses</td>
+          <td>Rp 4.500</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Cokelat Keju</td>
+          <td>roti + glaze cokelat + keju</td>
+          <td>Rp 4.500</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Susu Meses</td>
+          <td>roti + glaze susu + meses</td>
+          <td>Rp 4.500</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Susu Keju</td>
+          <td>roti + glaze susu + keju</td>
+          <td>Rp 4.500</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Cokelat Crunchy</td>
+          <td>roti + glaze cokelat + crunchy</td>
+          <td>Rp 5.000</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Cokelat Kacang</td>
+          <td>roti + glaze cokelat + kacang</td>
+          <td>Rp 5.000</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Cokelat Oreo</td>
+          <td>roti + glaze cokelat + oreo</td>
+          <td>Rp 5.000</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Cokelat Chocochip</td>
+          <td>roti + glaze cokelat + chocochip</td>
+          <td>Rp 5.000</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Vanilla Oreo</td>
+          <td>roti + glaze vanilla + oreo</td>
+          <td>Rp 5.000</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Vanilla Chocochip</td>
+          <td>roti + glaze vanilla + chocochip</td>
+          <td>Rp 5.000</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Tiramisu Crunchy</td>
+          <td>roti + glaze tiramisu + crunchy</td>
+          <td>Rp 5.000</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Tiramisu Kacang</td>
+          <td>roti + glaze tiramisu + kacang</td>
+          <td>Rp 5.000</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Tiramisu Oreo</td>
+          <td>roti + glaze tiramisu + oreo</td>
+          <td>Rp 5.000</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Tiramisu Chocochip</td>
+          <td>roti + glaze tiramisu + chocochip</td>
+          <td>Rp 5.000</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Bakso Mayo</td>
+          <td>roti + bakso + mayo dan saus</td>
+          <td>Rp 6.000</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Sosis Mayo</td>
+          <td>roti + beef + mayo dan saus</td>
+          <td>Rp 6.000</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Sosis Keju</td>
+          <td>roti + beef + keju slice + mayo dan saus</td>
+          <td>Rp 7.000</td>
+        </tr>
+        </tr> <tr class="item rokuta">
+          <td>Abon</td>
+          <td>roti + abon + saus</td>
+          <td>Rp 7.000</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <!-- WhatsApp Chat Button -->
+   <a href="https://wa.me/6281330878436?text=Halo%2C+saya+tertarik+dengan+menu+risol+Anda.+Bisa+tanya-tanya+dan+order?%3F" 
+     class="whatsapp-button" 
+     target="_blank" 
+     rel="noopener noreferrer">
+    <i class="fab fa-whatsapp"></i>
+    <span class="text">Chat via WhatsApp</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

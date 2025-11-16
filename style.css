@@ -1,0 +1,202 @@
+/* === Variabel Warna & Animasi === */
+
+:root {
+  --primary-color: #8B0000; /* Merah gelap */
+  --secondary-color: #FFD700; /* Emas */
+  --background: #FFF8E1; /* Kuning lembut */
+  --text-color: #333;
+  --hover-color: #FFA726; /* Oranye hangat */
+  --transition-speed: 0.3s;
+}
+
+/* === Gaya Dasar === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, sans-serif;
+  background-color: var(--background);
+  color: var(--text-color);
+  line-height: 1.6;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+header {
+  background: url(https://rare-cyan-txfh1mm4k2.edgeone.app/Desain%20tanpa%20judul.jpg) no-repeat center center/cover;
+  color: rgb(255, 255, 255);
+  padding: 15px 10px;
+  text-align: center;
+}
+
+b {
+  margin-bottom: 15px;
+  font-size: 3rem;
+  color: #FFD700;
+}
+
+/* === Tombol Filter === */
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.btn {
+  padding: 8px 12px;
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all var(--transition-speed) ease;
+  font-weight: bold;
+  font-size: 0.85rem;
+  flex: 1;
+  min-width: 80px;
+  max-width: 120px;
+  text-align: center;
+}
+
+.btn:hover {
+  background-color: var(--hover-color);
+  transform: scale(1.05);
+}
+
+.btn.active {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+/* === Tabel Menu === */
+main {
+  padding: 10px;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.5s ease;
+  min-width: 300px;
+}
+
+th, td {
+  padding: 12px 8px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  transition: background-color var(--transition-speed) ease;
+  font-size: 0.9rem;
+}
+
+th {
+  background-color: var(--primary-color);
+  color: rgb(255, 255, 255);
+  position: sticky;
+  top: 0;
+}
+
+tr:hover {
+  background-color: rgba(255, 167, 38, 0.1);
+}
+
+/* === Animasi === */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease;
+}
+
+/* === WhatsApp Button === */
+.whatsapp-button {
+  position: fixed;
+  bottom: 15px;
+  right: 15px;
+  background-color: #25D366;
+  color: white;
+  padding: 12px 15px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.whatsapp-button:hover {
+  background-color: #2fd86a;
+  transform: scale(1.05);
+}
+
+.whatsapp-button i {
+  font-size: 18px;
+}
+
+.whatsapp-button .text {
+  display: inline;
+}
+
+/* === Responsif Mobile === */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.3rem;
+  }
+  
+  .btn {
+    padding: 8px 10px;
+    font-size: 0.8rem;
+  }
+
+  th, td {
+    padding: 10px 6px;
+    font-size: 0.85rem;
+  }
+
+  .whatsapp-button {
+    padding: 10px 12px;
+    font-size: 12px;
+    bottom: 10px;
+    right: 10px;
+  }
+}
+
+@media (max-width: 400px) {}
+  .filter-buttons {
+    gap: 5px;
+  }
+  
+  .btn {
+    min-width: 70px;
+    padding: 6px 8px;
+  }
+  
+  .whatsapp-button {
+    font-size: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    justify-content: center;
+  }
+  
+  .whatsapp-button .text {
+    display: none;
+  }
+  
+  .whatsapp-button i {
+    font-size: 20px;
+    margin-right: 0;
+  }
